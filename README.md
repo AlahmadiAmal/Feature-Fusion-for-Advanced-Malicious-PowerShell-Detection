@@ -19,7 +19,7 @@ The dataset comprises a diverse collection of PowerShell scripts, including both
 ---
 
 ## 📁 Dataset Structure
-The dataset is stored in **PKL** format and contains **two columns**:  
+The dataset is provided in **PKL** format and contains **two columns**:  
 
 | Column  | Description |
 |---------|-------------|
@@ -34,11 +34,19 @@ The dataset is stored in **PKL** format and contains **two columns**:
 
 ---
 
-## 📥 How to Load the Dataset
-You can load the dataset in Python using **pandas**, but first you need to unzip the file:
+## 📥 How to Download & Load the Dataset
+The dataset is too large for direct storage in the repository and is instead provided in the **[Releases](../../releases)** section.
 
+### 1️⃣ Download the Dataset
 ```bash
-unzip dataset/dataset-scripts-labels-only.pkl.zip -d dataset/
+# Download the zip file from the latest release
+wget https://github.com/AlahmadiAmal/Feature-Fusion-for-Advanced-Malicious-PowerShell-Detection/releases/tag/v1.0/dataset-scripts-labels-only.pkl.zip
+
+# Unzip the file into the 'dataset' folder
+unzip dataset-scripts-labels-only.pkl.zip -d dataset/
+
+# (Optional) Remove the zip file
+rm dataset-scripts-labels-only.pkl.zip
 ```
 
 ```python
